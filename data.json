@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Grand Palace Hotel",
+    "price": 5000,
+    "roomType": "Deluxe",
+    "ratings": 4.5
+  },
+  {
+    "name": "Ocean View Resort",
+    "price": 3000,
+    "roomType": "Standard",
+    "ratings": 4.0
+  },
+  {
+    "name": "City Inn",
+    "price": 2000,
+    "roomType": "Budget",
+    "ratings": 3.8
+  }
+]
